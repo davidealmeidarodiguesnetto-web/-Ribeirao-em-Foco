@@ -1,0 +1,5 @@
+customtkinter==5.2.2
+Pillow>=10.4,<13
+packaging>=24,<27
+darkdetect==0.8.0
+pyodbc>=5.2,<6
