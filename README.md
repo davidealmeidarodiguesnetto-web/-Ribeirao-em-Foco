@@ -172,6 +172,9 @@ setx ERP_SMTP_SENHA "sua-senha-de-app"
 | `Invalid object name 'USUARIOS'` | A tabela de usuários ainda não foi criada no banco | Crie a tabela `USUARIOS` (veja a seção do banco de dados acima) |
 | `SMTP não configurado` | As variáveis de e-mail da recuperação de senha não foram definidas | Defina `ERP_SMTP_HOST`, `ERP_SMTP_USUARIO` e `ERP_SMTP_SENHA` e reabra o app |
 | Aviso "Logo não encontrada" | O arquivo `img/logo.png` não está na pasta | Coloque o seu logo em `img/logo.png` ou ajuste o caminho em `personalizacoes.json` |
+| exeplo: se o caminho da sua pasta do projeto for "C:\Users\Meu Computador\Downloads\Proj-Ribeiraoemfoco\PROJ-FINAL (1)\PROJ-FINAL\Ribeirao_Em_Foco_CustomTkinter\ribeirao_em_foco" |
+| use então o comando ( cd "C:\Users\Meu Computador\Downloads\Proj-Ribeiraoemfoco\PROJ-FINAL (1)\PROJ-FINAL\Ribeirao_Em_Foco_CustomTkinter\ribeirao_em_foco" ) |
+| e em seguida use ( .venv\Scripts\python.exe -m pip install pyodbc ) que isso provavelmente vai consertar |
 
 > 💡 Depois de instalar qualquer pacote ou mudar variáveis de ambiente, **feche e abra o app de novo** (e o terminal, no caso do `setx`).
 
